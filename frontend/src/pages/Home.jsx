@@ -11,6 +11,8 @@ import {
   ShieldCheck,
   AlertTriangle
 } from 'lucide-react';
+import LogisticsAnalyzer from '../components/LogisticsAnalyzer';
+
 
 export default function Home() {
   const [health, setHealth] = useState(null);
@@ -230,7 +232,13 @@ export default function Home() {
             </ol>
           </div>
         )}
+
+        {/* Agregator Usług Zewnętrznych: Nager.Date & Google Maps Distance Matrix */}
+        <div className="mt-12 pt-8 border-t border-slate-800/80">
+          <LogisticsAnalyzer />
+        </div>
       </main>
+
 
       {/* Footer */}
       <footer className="border-t border-slate-800/60 py-4 text-center text-xs text-slate-500">
